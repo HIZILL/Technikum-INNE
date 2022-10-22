@@ -1,0 +1,6 @@
+cd - zmiana ścieżki 
+cls - usuwa wszystkie komendy które wpisałeś 
+dir - pokazuje zawartość danego pliku folderu 
+	dir * plik.png - pokazuje czy w danym folderze są pliki o rozszeżeniu png
+
+../ - wróć do wcześniejszego katalogu np: C:\Users\Kuba 
